@@ -1,1 +1,5 @@
-# Point d'entrée de l'application
+matricule = input("Matricule : ")
+nom = input("Nom : ")
+prenom = input("Prénom : ")
+age = int(input("Âge : "))
+filiere = input("Filière : ")
