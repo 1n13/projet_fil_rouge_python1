@@ -20,3 +20,25 @@ else:
     print(f"Âge       : {age} ans")
     print(f"Filière   : {filiere}")
     print("==================")
+    
+    while True:
+    print("========================================")
+    print("        GESTION DES ETUDIANTS")
+    print("========================================")
+    print("1. Ajouter un étudiant")
+    print("2. Afficher les étudiants")
+    print("3. Rechercher un étudiant")
+    print("4. Enregistrer les notes")
+    print("5. Afficher le bulletin d'un étudiant")
+    print("6. Afficher les statistiques")
+    print("7. Quitter")
+    print("========================================")
+    choix = input("Votre choix : ")
+
+    if choix == "7":
+        print("Au revoir !")
+        break
+    elif choix in ["1", "2", "3", "4", "5", "6"]:
+        print("Fonctionnalité à venir.")
+    else:
+        print("Choix invalide : entrez un nombre entre 1 et 7.")
