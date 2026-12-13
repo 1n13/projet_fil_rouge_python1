@@ -1,4 +1,5 @@
 matricules_existants = ["ETU001", "ETU002"]
+filieres = ("GELO", "SRT", "DevWeb")
 
 matricule = input("Matricule : ")
 nom = input("Nom : ")
