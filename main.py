@@ -1,5 +1,6 @@
 matricules_existants = ["ETU001", "ETU002"]
 filieres = ("GELO", "SRT", "DevWeb")
+etudiants = []
 
 print("Filières disponibles :")
 for filiere_dispo in filieres:
@@ -26,6 +27,8 @@ else:
         "age": age,
         "filiere": filiere
     }
+        etudiants.append(etudiant)
+    matricules_existants.append(matricule)
     print("Étudiant enregistré avec succès !")
     print()
     print("===== RÉSUMÉ =====")
