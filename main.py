@@ -1,6 +1,11 @@
 matricules_existants = ["ETU001", "ETU002"]
 filieres = ("GELO", "SRT", "DevWeb")
 
+print("Filières disponibles :")
+for filiere_dispo in filieres:
+    print(f"- {filiere_dispo}")
+print(f"Nombre de filières : {len(filieres)}")
+
 matricule = input("Matricule : ")
 nom = input("Nom : ")
 prenom = input("Prénom : ")
@@ -11,6 +16,8 @@ if age < 16:
     print("Erreur : l'étudiant doit avoir au moins 16 ans.")
 elif matricule in matricules_existants:
     print("Erreur : ce matricule existe déjà.")
+elif filiere not in filieres:
+    print("Erreur : la filière saisie est invalide.")
 
     if choix == "7":
         print("Au revoir !")
